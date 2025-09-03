@@ -1,0 +1,95 @@
+/* 
+QPushButton 
+*/
+/* QPushButton
+{
+    border: none;
+} */
+
+QWidget#centralwidget{
+    background-color: rgb(185, 187, 189);
+}
+
+
+/* 
+EnableButton
+*/
+EnableButton
+{
+    border: 1px solid rgb(182, 184, 184);
+    background-color: rgb(213, 216, 216);
+    border-radius: 12px;
+    color:rgb(8, 8, 8);
+}
+
+/* 
+ToggleButton 
+*/
+ToggleButton
+{
+    border: none;
+    background-color: rgba(213, 216, 216, 0);
+    color:rgba(8, 8, 8, 0);
+}
+
+
+/* 
+ValueLable 
+*/
+QGroupBox#ValueLable
+{
+    border: 1px solid rgb(65, 65, 65);
+    background-color: rgb(213, 216, 216);
+    border-radius: 12px;
+}
+QLabel#ValueLable{
+    color:rgb(15, 15, 15);
+}
+
+/* 
+ValueCombox 
+*/
+
+QGroupBox#ValueCombox{
+    border: 1px solid rgb(65, 65, 65);
+    background-color: rgb(213, 216, 216);
+    border-radius: 12px;
+}
+
+QLineEdit#ValueCombox{
+    border:none;
+    background-color: rgb(213, 216, 216);
+    border-radius: 12px;
+    color:rgb(15, 15, 15);
+}
+
+QLabel#ValueCombox{
+    color:rgb(15, 15, 15);
+}
+
+QPushButton#ValueCombox{
+    border: none;
+    background-color: rgba(240, 248, 255, 0);
+}
+
+/* 
+TransparentButton 
+*/
+TransparentButton
+{
+    border: none;
+    background-color: rgba(213, 216, 216, 0);
+    color:rgb(15, 15, 15);
+}
+
+
+/* 
+PushButton
+ */
+PushButton
+{
+    border: 1px solid rgb(182, 184, 184);
+    background-color: rgb(213, 216, 216);
+    border-radius: 12px;
+    color:rgb(8, 8, 8);
+}

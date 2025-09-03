@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/disable.png</file>
+        <file>img/disable2.png</file>
+        <file>img/off.png</file>
+        <file>img/off_red.png</file>
+        <file>img/on.png</file>
+        <file>img/on_blue.png</file>
+        <file>img/pause.png</file>
+        <file>img/play.png</file>
+        <file>img/head.jpg</file>
+        <file>img/transparentHead.png</file>
+    </qresource>
+</RCC>

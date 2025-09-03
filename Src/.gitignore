@@ -1,0 +1,6 @@
+#build
+./build/
+#.user
+./QWS.pro.user
+#Bin
+./Bin/
